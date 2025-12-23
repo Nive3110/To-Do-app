@@ -15,5 +15,6 @@
 github : https://github.com/Nive3110/To-Do.git
 2. Run `npm install`
 3. Run `npm run dev`
-
-4.
+git config --global user.name "Nive3110"
+git config --global user.email "nivedithanive9284@gmail.com"1234
+manju nivedita
